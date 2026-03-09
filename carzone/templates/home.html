@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Car Zone</title>
+</head>
+
+<body>
+
+<h1>🚗 Car Zone - Used Cars</h1>
+
+{% for car in cars %}
+
+<div style="border:1px solid black;padding:10px;margin:10px">
+
+<h2>{{ car.title }}</h2>
+<p>Brand: {{ car.brand }}</p>
+<p>Model: {{ car.model }}</p>
+<p>Year: {{ car.year }}</p>
+<p>Price: ₹{{ car.price }}</p>
+<p>City: {{ car.city }}</p>
+
+</div>
+
+{% endfor %}
+
+</body>
+</html>
